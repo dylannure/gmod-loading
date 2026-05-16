@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>LBDH Loading Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video id="bgVideo" autoplay muted loop playsinline>
+    <source src="assets/background.mp4" type="video/mp4">
+</video>
+
+<div class="shade"></div>
+<div class="grain"></div>
+
+<div class="main">
+    <div class="avatar">?</div>
+    <div class="title">LBDH</div>
+    <div class="subtitle" id="statusText">Connexion au serveur...</div>
+
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <div class="volumeBox">
+        <span>Volume musique</span>
+        <input id="volumeSlider" type="range" min="0" max="100" value="35">
+    </div>
+</div>
+
+<div class="percent" id="percentText">0%</div>
+
+<audio id="bgMusic" autoplay loop>
+    <source src="assets/music.ogg" type="audio/ogg">
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
